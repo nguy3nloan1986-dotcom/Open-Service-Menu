@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#help-container {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  z-index: 10;
+}
+
+#help-btn {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+  border: 2px solid #888;
+  transition: all 0.2s ease;
+}
+
+#help-btn:hover {
+  background-color: #666;
+  transform: scale(1.1);
+}
+
+#password-text {
+  display: none;
+  color: #fff;
+  background-color: rgba(20, 20, 20, 0.9);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: sans-serif;
+  border: 1px solid #555;
+}
+
+.show-text {
+  display: block !important;
+}
+
+#overlay-container {
+  width: 450px;
+  height: 550px;
+  background-color: rgba(25, 25, 25, 0.95);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: scroll;
+  padding: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+#overlay-container::-webkit-scrollbar {
+  display: none;
+}
+
+.menu-btn {
+  width: 100%;
+  min-height: 75px;
+  margin-bottom: 15px;
+  background-color: #3a3a3a;
+  color: white;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.menu-btn:focus, .menu-btn:hover {
+  background-color: #555;
+  border-color: #00bfff;
+  outline: none;
+  transform: scale(1.03);
+}

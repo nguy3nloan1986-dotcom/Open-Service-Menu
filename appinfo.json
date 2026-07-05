@@ -1,0 +1,12 @@
+{
+  "id": "com.open.hidden.menu",
+  "noSplashOnLaunch": true,
+  "spinnerOnLaunch": false,
+  "version": "1.0.0",
+  "vendor": "MyTVApp",
+  "type": "web",
+  "main": "index.html",
+  "title": "Open Service Menu",
+  "icon": "icon.png",
+  "defaultWindowType": "overlay"
+}

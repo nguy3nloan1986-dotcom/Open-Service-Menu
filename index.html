@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="help-container">
+    <div id="password-text">Password: 0413</div>
+    <div id="help-btn">?</div>
+  </div>
+
+  <div id="overlay-container">
+    <button class="menu-btn" data-luna="luna://com.webos.service.applicationManager/launch" data-params='{"id":"com.webos.app.factorywin","params":{"id":"executeFactory","irKey":"ezAdjust"}}'>ezAdjust (Service 1)</button>
+    <button class="menu-btn" data-luna="luna://com.webos.service.applicationManager/launch" data-params='{"id":"com.webos.app.factorywin","params":{"id":"executeFactory","irKey":"inStart"}}'>inStart (Service 2)</button>
+    <button class="menu-btn" data-luna="luna://com.webos.service.applicationManager/launch" data-params='{"id":"com.webos.app.factorywin","params":{"id":"executeFactory","irKey":"inStop"}}'>inStop (Factory Reset)</button>
+    <button class="menu-btn" data-luna="luna://com.webos.service.applicationManager/launch" data-params='{"id":"com.webos.app.factorywin","params":{"id":"executeFactory","irKey":"powerOnly"}}'>powerOnly</button>
+    <button class="menu-btn" data-luna="luna://com.webos.service.applicationManager/launch" data-params='{"id":"com.webos.app.factorywin","params":{"id":"executeFactory","irKey":"pCheck"}}'>pCheck (Picture Test)</button>
+    <button class="menu-btn" data-luna="luna://com.webos.service.applicationManager/launch" data-params='{"id":"com.webos.app.factorywin","params":{"id":"executeFactory","irKey":"sCheck"}}'>sCheck (Sound Test)</button>
+    <button class="menu-btn" data-luna="luna://com.webos.service.applicationManager/launch" data-params='{"id":"com.webos.app.factorywin","params":{"id":"executeFactory","irKey":"tilt"}}'>tilt (White Screen)</button>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
