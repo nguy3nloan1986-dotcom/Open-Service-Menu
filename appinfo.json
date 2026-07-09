@@ -8,5 +8,6 @@
   "main": "index.html",
   "title": "Open Service Menu",
   "icon": "icon.png",
-  "defaultWindowType": "overlay"
+  "defaultWindowType": "overlay",
+  "appDescription": "An overlay app to quickly open webOS hidden service menus (inStart, ezAdjust, etc.) without interrupting the current app or HDMI input.\n\n//!// Do not change anything in the hidden menu unless you know what you are doing //!//\n\nApp made by Kzu.\nThanks!"
 }
